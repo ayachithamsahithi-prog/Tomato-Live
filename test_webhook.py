@@ -10,7 +10,7 @@ body = {
     "id": "pay_evt_001",
     "type": "payment.succeeded",
     "data": {
-        "order_id": "3148d25a-274c-4be4-afd9-75108f56fdb7",
+        "order_id": "c8b0b7db-0a72-45e8-85f6-a7126d49ec9e",
         "amount": 150
     }
 }
@@ -32,7 +32,7 @@ headers = {
 }
 
 request = urllib.request.Request(
-    "http://127.0.0.1:8000/api/payments/webhook",
+    "https://tomato-live-hkmr.onrender.com/api/payments/webhook",
     data=raw_body.encode(),
     headers=headers,
     method="POST"
